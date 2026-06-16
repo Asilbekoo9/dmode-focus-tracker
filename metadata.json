@@ -1,0 +1,6 @@
+{
+  "name": "FocusTracker",
+  "description": "A premium, minimalist Dark-Mode Personal Productivity & Track System, featuring a daily routine timer, streak tracker, ambient smart alarms, interactive touchscreen whiteboard, and custom focus atmospheres.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
